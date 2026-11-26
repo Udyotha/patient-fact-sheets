@@ -1,0 +1,4 @@
+# Keep the fact sheets out of search engines — people reach them via the QR codes.
+/pdfs/*
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=3600

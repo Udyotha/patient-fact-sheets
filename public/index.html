@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Fact sheets</title>
+  <style>
+    :root { color-scheme: light dark; --fg: #1d2330; --muted: #5d6677; --line: #e3e6ec; --bg: #fff; --accent: #0b6bcb; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #e8ebf1; --muted: #9aa3b2; --line: #2c3340; --bg: #14181f; --accent: #6cb2ff; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); }
+    main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 1.6rem; margin: 0 0 4px; }
+    p { color: var(--muted); margin: 0 0 20px; }
+    input { width: 100%; padding: 12px 14px; font: inherit; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: inherit; }
+    input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    ul { list-style: none; padding: 0; margin: 16px 0 0; }
+    li a { display: block; padding: 13px 4px; border-bottom: 1px solid var(--line); color: var(--fg); text-decoration: none; }
+    li a:hover, li a:focus { color: var(--accent); }
+    li a::after { content: "PDF"; float: right; font-size: .75rem; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; margin-top: 3px; }
+    .empty { display: none; padding: 16px 4px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Fact sheets</h1>
+    <p>55 sheets. Tap one to open it.</p>
+    <input id="q" type="search" placeholder="Search…" aria-label="Search fact sheets" autocomplete="off">
+    <ul id="list">
+      <li><a href="/fs/ankle-sprain">Ankle sprain</a></li>
+      <li><a href="/fs/appendicitis">Appendicitis</a></li>
+      <li><a href="/fs/back-pain">Back pain</a></li>
+      <li><a href="/fs/bedside-ultrasound-examination">Bedside ultrasound examination</a></li>
+      <li><a href="/fs/bells-palsy">Bell&#39;s palsy</a></li>
+      <li><a href="/fs/benign-paroxysmal-positional-vertigo">Benign paroxysmal positional vertigo</a></li>
+      <li><a href="/fs/bleeding-in-early-pregnancy">Bleeding in early pregnancy</a></li>
+      <li><a href="/fs/care-of-temporary-cast">Care of temporary cast</a></li>
+      <li><a href="/fs/carpal-tunnel-syndrome">Carpal tunnel syndrome</a></li>
+      <li><a href="/fs/cellulitis">Cellulitis</a></li>
+      <li><a href="/fs/chest-pain">Chest pain</a></li>
+      <li><a href="/fs/clavicle-fracture">Clavicle fracture</a></li>
+      <li><a href="/fs/constipation">Constipation</a></li>
+      <li><a href="/fs/diarrhea-and-vomiting">Diarrhea and vomiting</a></li>
+      <li><a href="/fs/diverticular-disease">Diverticular disease</a></li>
+      <li><a href="/fs/driving-safety-and-medicine">Driving safety and medicine</a></li>
+      <li><a href="/fs/dvt">DVT (deep vein thrombosis)</a></li>
+      <li><a href="/fs/ear-infections">Ear infections</a></li>
+      <li><a href="/fs/elbow-bursitis">Elbow bursitis</a></li>
+      <li><a href="/fs/elbow-tendinopathy">Elbow tendinopathy</a></li>
+      <li><a href="/fs/fall-prevention-home-safety">Fall prevention - home safety</a></li>
+      <li><a href="/fs/gallstones">Gallstones</a></li>
+      <li><a href="/fs/gastro-oesophageal-reflux-disease">Gastro-oesophageal reflux disease</a></li>
+      <li><a href="/fs/gastroenteritis">Gastroenteritis</a></li>
+      <li><a href="/fs/blood-transfusion-guide">General guide to blood transfusion</a></li>
+      <li><a href="/fs/glandular-fever">Glandular fever</a></li>
+      <li><a href="/fs/hypoglycemia">Hypoglycemia</a></li>
+      <li><a href="/fs/intraosseous-insertion">Intraosseous insertion</a></li>
+      <li><a href="/fs/kidney-stones">Kidney stones</a></li>
+      <li><a href="/fs/knee-injuries">Knee injuries</a></li>
+      <li><a href="/fs/lumbar-puncture">Lumbar puncture</a></li>
+      <li><a href="/fs/medical-imaging-in-pregnancy">Medical imaging in pregnancy</a></li>
+      <li><a href="/fs/mild-traumatic-brain-injury">Mild traumatic brain injury</a></li>
+      <li><a href="/fs/narcotic-painkillers">Narcotic painkillers</a></li>
+      <li><a href="/fs/nausea-and-vomiting-in-pregnancy">Nausea and vomiting in pregnancy</a></li>
+      <li><a href="/fs/non-migraine-headache">Non-migraine headache</a></li>
+      <li><a href="/fs/nosebleed">Nosebleed</a></li>
+      <li><a href="/fs/orbital-fractures">Orbital fractures</a></li>
+      <li><a href="/fs/pain-management">Pain management</a></li>
+      <li><a href="/fs/pelvic-inflammatory-disease">Pelvic inflammatory disease</a></li>
+      <li><a href="/fs/peptic-ulcer-disease">Peptic ulcer disease</a></li>
+      <li><a href="/fs/prosthetic-hip-dislocation">Prosthetic hip dislocation</a></li>
+      <li><a href="/fs/rib-fractures">Rib fractures</a></li>
+      <li><a href="/fs/seizure">Seizure</a></li>
+      <li><a href="/fs/shingles">Shingles</a></li>
+      <li><a href="/fs/shoulder-dislocation">Shoulder dislocation</a></li>
+      <li><a href="/fs/skin-cuts-and-scrapes">Skin cuts and scrapes</a></li>
+      <li><a href="/fs/smoke-inhalation">Smoke inhalation</a></li>
+      <li><a href="/fs/something-in-your-eye">Something in your eye</a></li>
+      <li><a href="/fs/tick-management">Tick management</a></li>
+      <li><a href="/fs/tonsillitis">Tonsillitis</a></li>
+      <li><a href="/fs/urinary-tract-infections">Urinary tract infections</a></li>
+      <li><a href="/fs/using-crutches">Using crutches</a></li>
+      <li><a href="/fs/whiplash">Whiplash</a></li>
+      <li><a href="/fs/wound-care">Wound care</a></li>
+    </ul>
+    <div class="empty" id="empty">No matching fact sheets.</div>
+  </main>
+  <script>
+    const q = document.getElementById("q"), items = [...document.querySelectorAll("#list li")], empty = document.getElementById("empty");
+    q.addEventListener("input", () => {
+      const t = q.value.trim().toLowerCase(); let shown = 0;
+      for (const li of items) { const m = li.textContent.toLowerCase().includes(t); li.style.display = m ? "" : "none"; shown += m; }
+      empty.style.display = shown ? "none" : "block";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Fact sheets</title>
+  <style>
+    :root { color-scheme: light dark; --fg: #1d2330; --muted: #5d6677; --line: #e3e6ec; --bg: #fff; --accent: #0b6bcb; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #e8ebf1; --muted: #9aa3b2; --line: #2c3340; --bg: #14181f; --accent: #6cb2ff; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); }
+    main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 1.6rem; margin: 0 0 4px; }
+    p { color: var(--muted); margin: 0 0 20px; }
+    input { width: 100%; padding: 12px 14px; font: inherit; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: inherit; }
+    input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    ul { list-style: none; padding: 0; margin: 16px 0 0; }
+    li a { display: block; padding: 13px 4px; border-bottom: 1px solid var(--line); color: var(--fg); text-decoration: none; }
+    li a:hover, li a:focus { color: var(--accent); }
+    li a::after { content: "PDF"; float: right; font-size: .75rem; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; margin-top: 3px; }
+    .empty { display: none; padding: 16px 4px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Fact sheets</h1>
+    <p>{{COUNT}} sheets. Tap one to open it.</p>
+    <input id="q" type="search" placeholder="Search…" aria-label="Search fact sheets" autocomplete="off">
+    <ul id="list">
+{{ITEMS}}
+    </ul>
+    <div class="empty" id="empty">No matching fact sheets.</div>
+  </main>
+  <script>
+    const q = document.getElementById("q"), items = [...document.querySelectorAll("#list li")], empty = document.getElementById("empty");
+    q.addEventListener("input", () => {
+      const t = q.value.trim().toLowerCase(); let shown = 0;
+      for (const li of items) { const m = li.textContent.toLowerCase().includes(t); li.style.display = m ? "" : "none"; shown += m; }
+      empty.style.display = shown ? "none" : "block";
+    });
+  </script>
+</body>
+</html>
