@@ -2,8 +2,8 @@
 
 Each fact sheet PDF gets a short link and a QR code. Scanning a code opens that PDF.
 
-- Site: https://district-general-hospital-horana.pages.dev
-- Link format: `https://district-general-hospital-horana.pages.dev/fs/<slug>` → redirects to `/pdfs/<slug>.pdf`
+- Site: https://patient-fact-sheets.pages.dev
+- Link format: `https://patient-fact-sheets.pages.dev/fs/<slug>` → redirects to `/pdfs/<slug>.pdf`
 
 ## What's in here
 
@@ -24,9 +24,9 @@ Each fact sheet PDF gets a short link and a QR code. Scanning a code opens that 
 
 1. Push this folder to a **private** GitHub repo.
 2. Cloudflare dashboard → **Workers & Pages** → Create → **Pages** → Connect to Git → pick the repo.
-3. Project name: `district-general-hospital-horana`
+3. Project name: `patient-fact-sheets`
    Framework preset: **None** · Build command: *(leave empty)* · Build output directory: **`public`**
-4. Deploy, then open `https://district-general-hospital-horana.pages.dev/fs/ankle-sprain` to check.
+4. Deploy, then open `https://patient-fact-sheets.pages.dev/fs/ankle-sprain` to check.
 5. Scan a few codes from `qr/all-qr-codes-A4.pdf` on an iPhone and an Android phone **before printing anything**.
 
 > If Cloudflare gives the project a different address (e.g. with a random suffix), update `site.config.json`
